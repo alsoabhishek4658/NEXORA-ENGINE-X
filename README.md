@@ -1,8 +1,14 @@
-# NEXORA ENGINE X `v3.0.1`
+   # NEXORA ENGINE X `v3.0.1`
 
 **Intelligent performance. Effortless control.**  
 *Made exclusively for OnePlus Pad 2 (`OPD2403` / `OP5DAAL1` / SM8650)* · Author: **GhÕsTRìdÊr**
+         📬 Connect With Me
 
+<p align="center">
+  <a href="https://t.me/Abk_And">
+    <img src="https://img.shields.io/badge/Telegram-%40Abk__And-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @Abk_And"/>
+  </a>
+</p>
 > Safety note: Automatically refuses to install or run on any other phone or tablet.
 
 🚀 NEXORA ENGINE X — SCREENSHOTS
