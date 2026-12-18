@@ -5,16 +5,43 @@
 
 > Safety note: Automatically refuses to install or run on any other phone or tablet.
 
-🚀 NEXORA ENGINE X
+🚀 NEXORA ENGINE X — SCREENSHOTS
 
-🖥️ Project Preview
+Explore the NEXORA ENGINE X interface.
 
-<p align="center">
-  <img src="screenshots/home.png" width="100%" alt="NEXORA Main Dashboard">
-</p><p align="center">
-  <img src="screenshots/dashboard.png" width="100%" alt="NEXORA Dashboard">
-</p>
----
+🏠 Home Dashboard
+
+"Home" (home.jpg)
+
+⚡ Cooldown
+
+"Cooldown" (cooldown.jpg)
+
+🚀 Bypass
+
+"Bypass" (bypass.jpg)
+
+🎮 Gaming Interface
+
+"Games" (games.jpg)
+
+🎨 Themes
+
+"Themes" (themes.jpg)
+
+⚙️ Performance Tuning
+
+"Tuning" (tuning.jpg)
+
+More Previews
+
+"Home Preview" (home1.jpg)
+
+"Bypass Preview" (bypass1.jpg)
+
+"Gaming Preview" (games1.jpg)
+
+"Tuning Preview" (tuning1.jpg)
 
 ## What It Does?
 
