@@ -5,6 +5,15 @@
 
 > Safety note: Automatically refuses to install or run on any other phone or tablet.
 
+🚀 NEXORA ENGINE X
+
+🖥️ Project Preview
+
+<p align="center">
+  <img src="screenshots/home.png" width="100%" alt="NEXORA Main Dashboard">
+</p><p align="center">
+  <img src="screenshots/dashboard.png" width="100%" alt="NEXORA Dashboard">
+</p>
 ---
 
 ## What It Does?
