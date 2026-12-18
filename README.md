@@ -1,14 +1,3 @@
-<img width="3000" height="2120" alt="tuning1" src="https://github.com/user-attachments/assets/5bcd8292-c70c-4d86-a681-ae5c152c6df8" />
-<img width="3000" height="2120" alt="tuning" src="https://github.com/user-attachments/assets/f729c32b-e352-4853-a465-bb7f7309ba39" />
-<img width="3000" height="2120" alt="themes" src="https://github.com/user-attachments/assets/6a3ebe20-215b-494e-bb3d-554c54ead7a5" />
-<img width="3000" height="2120" alt="home1" src="https://github.com/user-attachments/assets/0a03cbda-f96b-4136-962a-717fee197eaf" />
-<img width="3000" height="2120" alt="home" src="https://github.com/user-attachments/assets/bbc0507d-548f-4b72-a37d-249491ba45d9" />
-<img width="3000" height="2120" alt="games1" src="https://github.com/user-attachments/assets/8b98df4d-eacb-4c32-9c4b-5c3128f7a864" />
-<img width="3000" height="2120" alt="games" src="https://github.com/user-attachments/assets/7c2d5b89-fd86-4bec-b393-e596d6214a24" />
-<img width="3000" height="2120" alt="cooldown" src="https://github.com/user-attachments/assets/b605ab80-949f-4bab-a658-d5a6cbf76f52" />
-<img width="3000" height="2120" alt="bypass1" src="https://github.com/user-attachments/assets/84a9cbde-1024-4508-92cc-7be8f773439b" />
-<img width="3000" height="2120" alt="bypass" src="https://github.com/user-attachments/assets/0b996411-b6ce-4f05-821e-ebaea099a965" />
-
 # NEXORA ENGINE X `v3.0.1`
 
 **Intelligent performance. Effortless control.**  
@@ -22,37 +11,35 @@ Explore the NEXORA ENGINE X interface.
 
 🏠 Home Dashboard
 
-"Home" (home.jpg)
+<img width="3000" height="2120" alt="home" src="https://github.com/user-attachments/assets/5ccc7bfc-238a-42a8-880f-2ed051f103a4" />
 
 ⚡ Cooldown
 
-"Cooldown" (cooldown.jpg)
+<img width="3000" height="2120" alt="cooldown" src="https://github.com/user-attachments/assets/50d53527-ed11-409a-9f40-97a667b4be6a" />
 
 🚀 Bypass
 
-"Bypass" (bypass.jpg)
+<img width="3000" height="2120" alt="bypass" src="https://github.com/user-attachments/assets/2c9eff0d-4961-477b-a3b7-2939cb8524d8" />
 
-🎮 Gaming Interface
+🎮 Games & Logs
 
-"Games" (games.jpg)
+<img width="3000" height="2120" alt="games" src="https://github.com/user-attachments/assets/4ad30bcb-0f9c-4d0a-a837-aeada0d62371" />
 
 🎨 Themes
 
-"Themes" (themes.jpg)
+<img width="3000" height="2120" alt="themes" src="https://github.com/user-attachments/assets/a1edba13-0cb4-4994-bb8b-fe858de7c975" />
 
 ⚙️ Performance Tuning
 
-"Tuning" (tuning.jpg)
+<img width="3000" height="2120" alt="tuning" src="https://github.com/user-attachments/assets/6e1c0ee7-b808-4ac8-9589-088c400337c3" />
 
 More Previews
 
-"Home Preview" (home1.jpg)
+<img width="3000" height="2120" alt="home1" src="https://github.com/user-attachments/assets/0bf3aca0-be8e-4031-bd8f-cedc8407d0e6" />
+<img width="3000" height="2120" alt="bypass1" src="https://github.com/user-attachments/assets/04ad82c6-31fc-4490-a4ec-edc10ad103b7" />
+<img width="3000" height="2120" alt="games1" src="https://github.com/user-attachments/assets/7390fde6-d7ac-47b5-b63d-0bdc922f6ae6" />
 
-"Bypass Preview" (bypass1.jpg)
-
-"Gaming Preview" (games1.jpg)
-
-"Tuning Preview" (tuning1.jpg)
+<img width="3000" height="2120" alt="tuning1" src="https://github.com/user-attachments/assets/13d85f7e-d660-44d5-be7c-c90670a87a28" />
 
 ## What It Does?
 
