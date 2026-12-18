@@ -1,0 +1,27 @@
+# Packages that should NEVER trigger the GPU-busy gaming heuristic
+# (Root/WebUI tools, system UI, video players, browsers, note/PDF readers).
+com.resukisu.resukisu
+io.github.a13e300.ksuwebui
+com.nexora.qstiles
+com.android.settings
+com.android.systemui
+com.android.launcher
+com.oppo.launcher
+com.agy
+com.google.android.youtube
+com.google.android.apps.youtube.music
+in.startv.hotstar
+com.netflix.mediaclient
+com.amazon.avod.thirdpartyclient
+dev.anilbeesetti.nextplayer
+org.videolan.vlc
+com.mxtech.videoplayer.ad
+com.mxtech.videoplayer.pro
+com.lagradost.cloudstream3
+com.android.chrome
+com.pawxy.browser
+com.aistudio.monobrowser.qmztkp
+com.oneplus.note
+com.freenotes.freenotes
+com.ilovepdf.www
+andes.oplus.documentsreader

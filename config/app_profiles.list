@@ -1,0 +1,8 @@
+# Optional per-app profiles: one rule per line as package=mode
+# Supported modes: eco | perf | gaming | batt_save
+# Applies in Auto mode (still obeys screen-off, <=19% battery saver, cooldown, and 40°C thermal guard).
+# Example:
+# com.freenotes.freenotes=eco
+# com.oneplus.note=eco
+# com.ilovepdf.www=eco
+# andes.oplus.documentsreader=eco

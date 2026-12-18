@@ -1,0 +1,50 @@
+# One package name per line. Comments start with #.
+# Foreground match immediately unlocks Ultimate Gaming Mode (full max freqs below 40°C).
+# Note: /proc/game_opt/game_pid and GAME FRAME GROUP also auto-detect games automatically.
+
+# Detected installed games on this device
+com.sybogames.subway.surfers.game
+
+# Popular Android games
+com.tencent.ig
+com.pubg.imobile
+com.pubg.krmobile
+com.vng.pubgmobile
+com.rekoo.pubgm
+com.tencent.tmgp.pubgmhd
+com.tencent.tmgp.sgame
+com.mobile.legends
+com.riotgames.league.wildrift
+com.activision.callofduty.shooter
+com.garena.game.codm
+com.dts.freefireth
+com.dts.freefiremax
+com.miHoYo.GenshinImpact
+com.HoYoverse.hkrpgoversea
+com.HoYoverse.Nap
+com.kurogame.wutheringwaves.global
+com.epicgames.fortnite
+com.mojang.minecraftpe
+com.roblox.client
+com.supercell.brawlstars
+com.supercell.clashroyale
+com.supercell.clashofclans
+com.gameloft.android.ANMP.GloftA9HM
+com.ea.gp.fifamobile
+jp.konami.pesam
+com.netease.newspike
+com.innersloth.spacemafia
+com.kiloo.subwaysurf
+com.vectorunit.purple.googleplay
+com.ChillyRoom.DungeonShooter
+com.madfingergames.deadtrigger2
+com.nekki.shadowfight3
+
+# Emulators
+org.ppsspp.ppsspp
+org.dolphinemu.dolphinemu
+xyz.aethersx2.android
+com.github.stenzek.duckstation
+dev.eden.eden_emulator
+org.citra.citra_emu
+com.winlator

@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en" data-theme="liquid" data-blur="on">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>NEXORA ENGINE X</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+  </div>
+
+  <div class="wrap">
+    <header class="hdr">
+      <div class="brand">
+        <div class="logo-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19 10 5l4 8 6-8-6 14-4-8-6 8z"/>
+          </svg>
+        </div>
+        <div class="brand-txt">
+          <h1>NEXORA ENGINE X</h1>
+          <p class="sub">OnePlus Pad 2 Edition · v3.0.1 · by GhÕsTRìdÊr</p>
+        </div>
+      </div>
+
+      <div class="hdr-actions">
+        <button type="button" class="help-q help-hdr glass" data-help="guide" aria-label="Beginner guide and help" title="Beginner guide">?</button>
+
+        <!-- Custom in-DOM theme dropdown (prevents Android WebView native dropdown jumps) -->
+        <div class="theme-wrap" id="themeWrap">
+          <button type="button" id="themeBtn" class="theme-btn glass" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu">
+            <span class="theme-swatch" id="themeBtnSwatch"></span>
+            <span id="themeBtnLabel">Liquid Glass</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+
+          <div id="themeMenu" class="theme-menu glass-menu hidden" role="menu" aria-label="Choose theme">
+            <div class="menu-title">Appearance</div>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="liquid">
+              <span class="sw-dot dot-liquid"></span>
+              <span class="mi-text"><b>Liquid Glass</b><small>Refractive light glass</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="liquid-dark">
+              <span class="sw-dot dot-liquid-dark"></span>
+              <span class="mi-text"><b>Liquid Dark</b><small>Deep frosted glass</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="coloros17">
+              <span class="sw-dot dot-coloros"></span>
+              <span class="mi-text"><b>ColorOS 17</b><small>Aquamorphic light</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="coloros17-dark">
+              <span class="sw-dot dot-coloros-dark"></span>
+              <span class="mi-text"><b>ColorOS Dark</b><small>Aquamorphic dark</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="amoled">
+              <span class="sw-dot dot-amoled"></span>
+              <span class="mi-text"><b>AMOLED</b><small>True black battery</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <button type="button" class="menu-item" role="menuitemradio" data-theme-opt="minimal">
+              <span class="sw-dot dot-minimal"></span>
+              <span class="mi-text"><b>Minimal</b><small>Clean flat slate</small></span>
+              <svg class="mi-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>
+            </button>
+            <div class="menu-sep"></div>
+            <label class="menu-blur-row">
+              <span>Reduce blur</span>
+              <span class="sw sw-sm"><input type="checkbox" id="menuReduceBlur" /><span></span></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero glass">
+      <div class="hero-top">
+        <div class="hero-state">
+          <span class="pulse-dot" id="pulseDot"></span>
+          <div class="min-w0">
+            <div class="hero-label">ACTIVE PROFILE · INTELLIGENT PERFORMANCE</div>
+            <div class="hero-profile" id="profileTitle">Loading…</div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="badge-stack">
+            <span id="thermalBadge" class="pill pill-cool">--</span>
+            <span id="rrBadge" class="pill pill-rr hidden">60 Hz</span>
+            <span id="bypassBadge" class="pill pill-bypass hidden">Bypass On</span>
+            <span id="battBadge" class="pill pill-batt hidden">Batt Save</span>
+          </div>
+          <button type="button" class="help-q" data-help="hero" aria-label="Help for Active Profile">?</button>
+        </div>
+      </div>
+      <p class="hero-summary" id="heroSummary">Reading live sensors from your OnePlus Pad 2…</p>
+      <div class="chip-row" id="metaChips">
+        <span class="meta-chip" id="chipMode">Mode: --</span>
+        <span class="meta-chip" id="chipGame">Game: --</span>
+        <span class="meta-chip" id="chipApp">App: --</span>
+      </div>
+      <div class="quick-row">
+        <button type="button" id="cooldownQuickBtn" class="q-btn q-cool">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/></svg>
+          <span id="cooldownQuickText">Cooldown</span>
+        </button>
+        <button type="button" id="refreshBtn" class="q-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+          <span>Refresh</span>
+        </button>
+        <button type="button" class="q-btn" data-help="tiles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>QS Tiles Guide</span>
+        </button>
+        <span class="pid-tag" id="pidTag">PID --</span>
+      </div>
+    </section>
+
+    <div id="notice" class="notice hidden" role="status" aria-live="polite"></div>
+
+    <nav class="tabs glass" role="tablist" aria-label="Dashboard sections">
+      <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="overview">Overview</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tab="power">Power &amp; Cool</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tab="tuning">Tuning</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tab="games">Games &amp; Log</button>
+    </nav>
+
+    <!-- TAB: OVERVIEW -->
+    <main id="tab-overview" class="tab-pane active" role="tabpanel">
+      <div class="section-bar">
+        <span class="section-lbl">Live Tablet Vitals</span>
+        <button type="button" class="help-q help-sm" data-help="metrics" aria-label="Help for Live Vitals">?</button>
+      </div>
+      <section class="metrics">
+        <div class="tile glass">
+          <div class="t-head">
+            <span class="t-label">CPU Load</span>
+            <span class="t-ico ico-blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+            </span>
+          </div>
+          <span class="t-val tnum" id="cpuLoad">--%</span>
+          <span class="t-sub" id="peakCore">Fastest core: --%</span>
+        </div>
+        <div class="tile glass">
+          <div class="t-head">
+            <span class="t-label">GPU Busy</span>
+            <span class="t-ico ico-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M2 17h20v2H2z"/><circle cx="10" cy="11" r="2.2"/><circle cx="15.5" cy="11" r="1.4"/></svg>
+            </span>
+          </div>
+          <span class="t-val tnum" id="gpuBusy">--%</span>
+          <span class="t-sub" id="gpuMaxSub">Adreno 750</span>
+        </div>
+        <div class="tile glass">
+          <div class="t-head">
+            <span class="t-label">Surface Temp</span>
+            <span class="t-ico ico-emerald" id="tempIco" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+            </span>
+          </div>
+          <span class="t-val tnum" id="shellTemp">--°C</span>
+          <span class="t-sub" id="skinSub">Slows after 40°C</span>
+        </div>
+        <div class="tile glass">
+          <div class="t-head">
+            <span class="t-label">Battery</span>
+            <span class="t-ico ico-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2"/></svg>
+            </span>
+          </div>
+          <span class="t-val tnum" id="battPct">--%</span>
+          <span class="t-sub" id="battSub">--</span>
+        </div>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Switch Mode</div>
+            <p class="card-desc">Auto handles everything for you. Pick a manual mode anytime to override it.</p>
+          </div>
+          <button type="button" class="help-q" data-help="modes" aria-label="Help for Switch Mode">?</button>
+        </div>
+        <div class="mode-grid" id="modeButtons">
+          <button type="button" data-mode="auto" class="mode-btn mode-auto">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg></span>
+            <span class="mb-txt"><b>Auto</b><small>Smart balance — switches smoothly by load, games, lock &amp; heat</small></span>
+            <span class="rec-tag">Recommended</span>
+          </button>
+          <button type="button" data-mode="eco" class="mode-btn">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+            <span class="mb-txt"><b>Eco</b><small>Save battery</small></span>
+          </button>
+          <button type="button" data-mode="perf" class="mode-btn">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+            <span class="mb-txt"><b>Perf</b><small>Full speed</small></span>
+          </button>
+          <button type="button" data-mode="gaming" class="mode-btn">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg></span>
+            <span class="mb-txt"><b>Gaming</b><small>Max turbo</small></span>
+          </button>
+          <button type="button" data-mode="batt_save" class="mode-btn">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            <span class="mb-txt"><b>Batt Save</b><small>Stretch charge</small></span>
+          </button>
+          <button type="button" data-mode="cooldown" class="mode-btn mode-cool">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/></svg></span>
+            <span class="mb-txt"><b>Cooldown</b><small>Drop heat fast</small></span>
+          </button>
+          <button type="button" data-mode="stock" class="mode-btn">
+            <span class="mb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            <span class="mb-txt"><b>Stock</b><small>Pause limits</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="card glass accent-cyan">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Quick Settings Tiles (1-Tap Control)</div>
+            <p class="card-desc">Add <b>Nexora Cooldown</b> and <b>Nexora Profile</b> right into your top swipe-down shade so you never have to open this panel.</p>
+          </div>
+          <button type="button" class="help-q" data-help="tiles" aria-label="Help for Quick Settings Tiles">?</button>
+        </div>
+        <div class="qs-preview">
+          <div class="qs-pill">
+            <span class="qs-ico qs-cool">❄</span>
+            <span><b>Nexora Cooldown</b><small>Tap to cool down / return to Auto</small></span>
+          </div>
+          <div class="qs-pill">
+            <span class="qs-ico qs-prof">⚡</span>
+            <span><b>Nexora Profile</b><small>Tap to open a dropdown menu &amp; pick any profile</small></span>
+          </div>
+        </div>
+        <p class="qs-steps">Swipe down twice → tap <b>Edit (pencil)</b> → drag both tiles into your active Quick Settings. Long-press either tile anytime for a heads-up guide.</p>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Time in Mode</div>
+            <p class="card-desc" id="statsTotalSub">How your tablet has spent its time since the last reset.</p>
+          </div>
+          <div class="head-tools">
+            <button type="button" id="resetStatsBtn" class="mini-btn">Reset</button>
+            <button type="button" class="help-q" data-help="stats" aria-label="Help for Time in Mode">?</button>
+          </div>
+        </div>
+        <div class="stat-bar" id="statsBar"></div>
+        <div class="stat-legend" id="statsLegend">Collecting stats…</div>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Live Processor Speeds</div>
+            <p class="card-desc">Bright bar is live speed; tinted zone is the active limit compared to full hardware speed.</p>
+          </div>
+          <button type="button" class="help-q" data-help="clusters" aria-label="Help for Live Processor Speeds">?</button>
+        </div>
+        <div id="clusterRows" class="clusters"></div>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Per-Core Activity</div>
+            <p class="card-desc">Snapdragon 8 Gen 3 (2 Silver · 3 Gold · 2 Titanium · 1 Prime).</p>
+          </div>
+          <button type="button" class="help-q" data-help="cores" aria-label="Help for Per-Core Activity">?</button>
+        </div>
+        <div id="coreBars" class="cores"></div>
+      </section>
+    </main>
+
+    <!-- TAB: POWER & COOL -->
+    <main id="tab-power" class="tab-pane" role="tabpanel">
+      <section class="card glass accent-cyan">
+        <div class="card-head">
+          <div>
+            <div class="card-title tight">Manual Cooldown Mode</div>
+            <p class="card-desc">Drops CPU &amp; GPU speeds low and turns off touch boost so the tablet cools down quickly while staying usable.</p>
+          </div>
+          <div class="head-tools">
+            <button type="button" id="cooldownToggleBtn" class="btn-cool">Start</button>
+            <button type="button" class="help-q" data-help="cooldown" aria-label="Help for Manual Cooldown Mode">?</button>
+          </div>
+        </div>
+        <ul class="mini-list">
+          <li>CPU capped low (editable below) and GPU locked to <b>231 MHz</b></li>
+          <li>Auto-drops display refresh rate to <b>60 Hz</b> when sync is enabled</li>
+          <li>Runs until you tap <b>Stop</b>, or exits automatically at your target °C</li>
+        </ul>
+        <div class="preset-row">
+          <span class="preset-lbl">Auto-exit:</span>
+          <button type="button" class="preset-chip" data-fill="#cfgCoolExitC" data-val="0">Manual</button>
+          <button type="button" class="preset-chip" data-fill="#cfgCoolExitC" data-val="32">32°C</button>
+          <button type="button" class="preset-chip" data-fill="#cfgCoolExitC" data-val="34">34°C</button>
+          <button type="button" class="preset-chip" data-fill="#cfgCoolExitC" data-val="36">36°C</button>
+        </div>
+        <div class="form-grid">
+          <label>Auto-Exit Target (°C, 0 = manual)<input type="number" id="cfgCoolExitC" min="0" max="45" step="0.5" /></label>
+          <label>GPU Max Clock<button type="button" class="picker-btn" id="pickCoolGpu" data-picker="cfgCoolGpu">231 MHz</button></label>
+          <label>Silver (0–1) Max<button type="button" class="picker-btn" id="pickCoolP0" data-picker="cfgCoolP0">902 MHz</button></label>
+          <label>Gold (2–4) Max<button type="button" class="picker-btn" id="pickCoolP2" data-picker="cfgCoolP2">960 MHz</button></label>
+          <label>Titanium (5–6) Max<button type="button" class="picker-btn" id="pickCoolP5" data-picker="cfgCoolP5">845 MHz</button></label>
+          <label>Prime (7) Max<button type="button" class="picker-btn" id="pickCoolP7" data-picker="cfgCoolP7">787 MHz</button></label>
+        </div>
+        <button type="button" id="saveCoolBtn" class="btn-primary full">Save Cooldown Limits</button>
+      </section>
+
+      <section class="card glass accent-emerald">
+        <div class="card-head">
+          <div>
+            <div class="card-title tight">Auto Bypass Charging</div>
+            <p class="card-desc">Powers the tablet straight from your charger once you hit your target %, lowering heat and battery wear.</p>
+          </div>
+          <div class="head-tools">
+            <label class="sw"><input type="checkbox" id="cfgBypassEnable" /><span></span></label>
+            <button type="button" class="help-q" data-help="bypass" aria-label="Help for Auto Bypass Charging">?</button>
+          </div>
+        </div>
+        <div class="inline-status" id="bypassStatusLine">USB: -- · Current: -- mA · State: --</div>
+        <div class="warn-line hidden" id="regChgWarn"></div>
+        <div class="preset-row">
+          <span class="preset-lbl">Quick target:</span>
+          <button type="button" class="preset-chip" data-bypass="70">70%</button>
+          <button type="button" class="preset-chip" data-bypass="80">80%</button>
+          <button type="button" class="preset-chip" data-bypass="85">85%</button>
+          <button type="button" class="preset-chip" data-bypass="90">90%</button>
+        </div>
+        <div class="form-grid">
+          <label>Enable Bypass At (%)<input type="number" id="cfgBypassPct" min="40" max="100" /></label>
+          <label>Resume Charge At (%)<input type="number" id="cfgBypassExitPct" min="30" max="98" /></label>
+        </div>
+        <button type="button" id="saveBypassBtn" class="btn-primary full">Save Bypass Charging</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div class="card-title tight">Display Refresh &amp; Charge-Heat Safety</div>
+          <button type="button" class="help-q" data-help="safety" aria-label="Help for Display Refresh and Charge-Heat Safety">?</button>
+        </div>
+        <div class="sw-list">
+          <div class="sw-row"><div><b>Auto 60 Hz in Batt Save &amp; Cooldown</b><span>Saves display/GPU power automatically, then restores your original rate</span></div><label class="sw"><input type="checkbox" id="cfgAutoRr" /><span></span></label></div>
+          <div class="sw-row"><div><b>Fast-Charge Battery Heat Guard</b><span>Applies a gentle cooling cap while plugged in if the battery warms up</span></div><label class="sw"><input type="checkbox" id="cfgChgHeat" /><span></span></label></div>
+        </div>
+        <div class="preset-row">
+          <span class="preset-lbl">Saver refresh:</span>
+          <button type="button" class="preset-chip" data-fill="#cfgBattRr" data-val="60">60 Hz</button>
+          <button type="button" class="preset-chip" data-fill="#cfgBattRr" data-val="90">90 Hz</button>
+          <button type="button" class="preset-chip" data-fill="#cfgBattRr" data-val="120">120 Hz</button>
+        </div>
+        <div class="form-grid">
+          <label>Charge-Heat Trigger (°C)<input type="number" id="cfgChgBattC" min="32" max="45" step="0.5" /></label>
+          <label>Batt Save Refresh (Hz)<input type="number" id="cfgBattRr" min="30" max="144" step="30" /></label>
+        </div>
+        <button type="button" id="saveSafetyBtn" class="btn-primary full">Save Display &amp; Charge Rules</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head">
+          <div>
+            <div class="card-title tight">Idle-Lock Battery Saver &amp; DT2W</div>
+            <p class="card-desc">Saves power after the tablet stays locked, and jumps straight back to smooth Eco when you double-tap to wake.</p>
+          </div>
+          <div class="head-tools">
+            <label class="sw"><input type="checkbox" id="cfgIdleEnable" /><span></span></label>
+            <button type="button" class="help-q" data-help="idle" aria-label="Help for Idle-Lock Battery Saver">?</button>
+          </div>
+        </div>
+        <div class="inline-status" id="idleStatusLine">Idle lock timer: --</div>
+        <div class="preset-row">
+          <span class="preset-lbl">Lock delay:</span>
+          <button type="button" class="preset-chip" data-fill="#cfgIdleMin" data-val="10">10 min</button>
+          <button type="button" class="preset-chip" data-fill="#cfgIdleMin" data-val="20">20 min</button>
+          <button type="button" class="preset-chip" data-fill="#cfgIdleMin" data-val="30">30 min</button>
+          <button type="button" class="preset-chip" data-fill="#cfgIdleMin" data-val="60">60 min</button>
+        </div>
+        <div class="form-grid">
+          <label>Activate After Locked (min)<input type="number" id="cfgIdleMin" min="1" max="180" /></label>
+          <div class="sw-box">
+            <span>Eco on Double-Tap Wake</span>
+            <label class="sw"><input type="checkbox" id="cfgDt2wEco" /><span></span></label>
+          </div>
+        </div>
+        <button type="button" id="saveIdleBtn" class="btn-primary full">Save Idle-Lock Rules</button>
+      </section>
+
+      <section class="card glass accent-amber">
+        <div class="card-head">
+          <div>
+            <div class="card-title tight">Low Battery Conservation Mode</div>
+            <p class="card-desc">Gently lowers peak speeds automatically when battery falls to your trigger % to stretch remaining time.</p>
+          </div>
+          <div class="head-tools">
+            <label class="sw"><input type="checkbox" id="cfgBattEnable" /><span></span></label>
+            <button type="button" class="help-q" data-help="battsave" aria-label="Help for Low Battery Conservation Mode">?</button>
+          </div>
+        </div>
+        <div class="preset-row">
+          <span class="preset-lbl">Trigger at:</span>
+          <button type="button" class="preset-chip" data-batt="15">15%</button>
+          <button type="button" class="preset-chip" data-batt="19">19%</button>
+          <button type="button" class="preset-chip" data-batt="25">25%</button>
+          <button type="button" class="preset-chip" data-batt="30">30%</button>
+        </div>
+        <div class="form-grid">
+          <label>Trigger Level (%)<input type="number" id="cfgBattPct" min="1" max="80" /></label>
+          <label>Exit Level (%)<input type="number" id="cfgBattExitPct" min="2" max="95" /></label>
+          <label>Silver (0–1) Max<button type="button" class="picker-btn" id="pickBattP0" data-picker="cfgBattP0">1133 MHz</button></label>
+          <label>Gold (2–4) Max<button type="button" class="picker-btn" id="pickBattP2" data-picker="cfgBattP2">1286 MHz</button></label>
+          <label>Titanium (5–6) Max<button type="button" class="picker-btn" id="pickBattP5" data-picker="cfgBattP5">1190 MHz</button></label>
+          <label>Prime (7) Max<button type="button" class="picker-btn" id="pickBattP7" data-picker="cfgBattP7">1133 MHz</button></label>
+          <label>GPU Max Clock<button type="button" class="picker-btn" id="pickBattGpu" data-picker="cfgBattGpu">310 MHz</button></label>
+          <div class="sw-box">
+            <span>Pause while charging</span>
+            <label class="sw"><input type="checkbox" id="cfgBattSkipChg" /><span></span></label>
+          </div>
+        </div>
+        <button type="button" id="saveBattBtn" class="btn-primary full">Save Battery Limits</button>
+      </section>
+    </main>
+
+    <!-- TAB: TUNING -->
+    <main id="tab-tuning" class="tab-pane" role="tabpanel">
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Load, GPU Detection &amp; 40°C Guard</div>
+            <p class="card-desc">Fine-tune when Auto mode boosts to full speed and when surface heat protection starts.</p>
+          </div>
+          <div class="head-tools">
+            <button type="button" id="restoreTuningBtn" class="mini-btn">Defaults</button>
+            <button type="button" class="help-q" data-help="tuning" aria-label="Help for Load, GPU Detection and 40C Guard">?</button>
+          </div>
+        </div>
+        <div class="form-grid">
+          <label>Boost Above CPU Load (%)<input type="number" id="cfgHighLoad" min="20" max="99" /></label>
+          <label>Return to Eco Below (%)<input type="number" id="cfgExitLoad" min="10" max="95" /></label>
+          <label>Heat Throttle Start (°C)<input type="number" id="cfgThrottleC" min="35" max="50" step="0.5" /></label>
+          <label>Check Speed (ms)<input type="number" id="cfgPollMs" min="400" max="5000" step="100" /></label>
+          <label>3D Game GPU Threshold (%)<input type="number" id="cfgGpuBusy" min="20" max="100" /></label>
+          <label>3D Game Min CPU (%)<input type="number" id="cfgGpuMinCpu" min="0" max="100" /></label>
+        </div>
+        <div class="sw-list">
+          <div class="sw-row"><div><b>Allow true lowest idle clocks</b><span>Pins minimums to hardware least for cooler standby</span></div><label class="sw"><input type="checkbox" id="cfgHwMin" /><span></span></label></div>
+          <div class="sw-row"><div><b>Anti-lag scheduler tuning (WALT/UAG)</b><span>Moves heavy work up sooner to cut micro-lags</span></div><label class="sw"><input type="checkbox" id="cfgSched" /><span></span></label></div>
+          <div class="sw-row"><div><b>Touch input boost</b><span>Snappy brief lift when scrolling (off in save/cooldown)</span></div><label class="sw"><input type="checkbox" id="cfgInput" /><span></span></label></div>
+          <div class="sw-row"><div><b>Auto-detect unlisted 3D games</b><span>Boosts sustained heavy GPU+CPU apps, skipping excluded UI</span></div><label class="sw"><input type="checkbox" id="cfgGpuHeur" /><span></span></label></div>
+          <div class="sw-row"><div><b>Event notifications</b><span>Show an Android alert on Cooldown / Batt Save switches</span></div><label class="sw"><input type="checkbox" id="cfgNotify" /><span></span></label></div>
+        </div>
+        <button type="button" id="saveCfgBtn" class="btn-primary full">Save Tuning &amp; Reload</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Dashboard Appearance</div>
+            <p class="card-desc">Pick a visual style for this panel. Also available anytime from the top-right theme menu.</p>
+          </div>
+          <button type="button" class="help-q" data-help="appearance" aria-label="Help for Dashboard Appearance">?</button>
+        </div>
+        <div class="theme-cards" id="themeCards">
+          <button type="button" class="theme-card" data-theme-opt="liquid"><span class="sw-dot dot-liquid"></span><span>Liquid Glass</span></button>
+          <button type="button" class="theme-card" data-theme-opt="liquid-dark"><span class="sw-dot dot-liquid-dark"></span><span>Liquid Dark</span></button>
+          <button type="button" class="theme-card" data-theme-opt="coloros17"><span class="sw-dot dot-coloros"></span><span>ColorOS 17</span></button>
+          <button type="button" class="theme-card" data-theme-opt="coloros17-dark"><span class="sw-dot dot-coloros-dark"></span><span>ColorOS Dark</span></button>
+          <button type="button" class="theme-card" data-theme-opt="amoled"><span class="sw-dot dot-amoled"></span><span>AMOLED</span></button>
+          <button type="button" class="theme-card" data-theme-opt="minimal"><span class="sw-dot dot-minimal"></span><span>Minimal</span></button>
+        </div>
+        <div class="sw-row" style="margin-top:11px">
+          <div><b>Reduce glass blur</b><span>Solid cards keep GPU usage near zero while the dashboard is open</span></div>
+          <label class="sw"><input type="checkbox" id="cfgReduceBlur" /><span></span></label>
+        </div>
+      </section>
+    </main>
+
+    <!-- TAB: GAMES & LOG -->
+    <main id="tab-games" class="tab-pane" role="tabpanel">
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Gaming Whitelist</div>
+            <p class="card-desc">One app package name per line (e.g. <code>com.tencent.ig</code>). Unlocks full speed below 40°C whenever opened in Auto mode.</p>
+          </div>
+          <button type="button" class="help-q" data-help="games" aria-label="Help for Gaming Whitelist">?</button>
+        </div>
+        <textarea id="gamesArea" rows="6" spellcheck="false" placeholder="com.example.game"></textarea>
+        <button type="button" id="saveGamesBtn" class="btn-primary full" style="margin-top:9px">Save Games List</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Excluded Apps</div>
+            <p class="card-desc">Apps here will never trigger the 3D game detector — ideal for WebUI tools, browsers, video players, and note/PDF readers.</p>
+          </div>
+          <button type="button" class="help-q" data-help="exclude" aria-label="Help for Excluded Apps">?</button>
+        </div>
+        <textarea id="exclArea" rows="5" spellcheck="false" placeholder="com.example.reader"></textarea>
+        <button type="button" id="saveExclBtn" class="btn-primary full" style="margin-top:9px">Save Excluded Apps</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Per-App Profiles</div>
+            <p class="card-desc">Pin any app to a specific mode using <code>package=eco|perf|gaming|batt_save</code> (one rule per line).</p>
+          </div>
+          <button type="button" class="help-q" data-help="profiles" aria-label="Help for Per-App Profiles">?</button>
+        </div>
+        <textarea id="appProfArea" rows="5" spellcheck="false" placeholder="com.freenotes.freenotes=eco"></textarea>
+        <div class="warn-line hidden" id="appProfWarn" style="margin-top:9px;margin-bottom:0"></div>
+        <button type="button" id="saveAppProfBtn" class="btn-primary full" style="margin-top:9px">Save Per-App Profiles</button>
+      </section>
+
+      <section class="card glass">
+        <div class="card-head tight-head">
+          <div>
+            <div class="card-title tight">Activity Log</div>
+            <p class="card-desc">Recent profile switches, thermal steps, and bypass events.</p>
+          </div>
+          <button type="button" class="help-q" data-help="log" aria-label="Help for Activity Log">?</button>
+        </div>
+        <div class="preset-row" id="logFilters" style="margin-bottom:9px">
+          <button type="button" class="preset-chip active" data-logf="all">All</button>
+          <button type="button" class="preset-chip" data-logf="switch">Switches</button>
+          <button type="button" class="preset-chip" data-logf="thermal">Thermal</button>
+          <button type="button" class="preset-chip" data-logf="battery">Battery</button>
+        </div>
+        <pre id="logView" class="logbox">Loading…</pre>
+      </section>
+    </main>
+
+    <footer class="foot">
+      NEXORA ENGINE X · Power intelligently. Perform relentlessly. · OnePlus Pad 2 (OPD2403) · by GhÕsTRìdÊr
+    </footer>
+  </div>
+
+  <!-- Custom centered Glass Frequency/GPU Picker Modal -->
+  <div id="pickerBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="pickerTitle">
+    <div class="modal-sheet glass-menu">
+      <div class="modal-head">
+        <div>
+          <div class="modal-title" id="pickerTitle">Choose Limit</div>
+          <p class="modal-sub" id="pickerSub">Select an exact hardware speed step.</p>
+        </div>
+        <button type="button" id="pickerCloseBtn" class="modal-x" aria-label="Close">×</button>
+      </div>
+      <div class="modal-grid" id="pickerOptions"></div>
+    </div>
+  </div>
+
+  <!-- Universal Plain-English Help Box Modal -->
+  <div id="helpBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div class="modal-sheet glass-menu help-sheet">
+      <div class="modal-head">
+        <div>
+          <div class="help-kicker">PLAIN-ENGLISH GUIDE</div>
+          <div class="modal-title" id="helpTitle">Help</div>
+        </div>
+        <button type="button" id="helpCloseBtn" class="modal-x" aria-label="Close help">×</button>
+      </div>
+      <div class="help-body">
+        <div class="help-block">
+          <div class="help-subhead">What is this?</div>
+          <p id="helpWhat"></p>
+        </div>
+        <div class="help-block">
+          <div class="help-subhead">What does it do?</div>
+          <ul id="helpList" class="help-list"></ul>
+        </div>
+        <div class="help-tip">
+          <b>Beginner tip:</b> <span id="helpTip"></span>
+        </div>
+      </div>
+      <button type="button" id="helpDoneBtn" class="btn-primary full">Got it</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
